@@ -1,0 +1,103 @@
+body {
+  background-color: #f4f7f6;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.contenedor {
+  background-color: #ffffff;
+  width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #333333;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.grupo-campo {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555555;
+}
+
+input {
+  width: 95%;
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.error {
+  color: #ff0000;
+  font-size: 12px;
+  margin-top: 5px;
+  min-height: 15px;
+}
+
+.exito {
+  color: #00aa00;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.grupo-botones {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-enviar {
+  background-color: #15d642;
+  color: #ffffff;
+  width: 48%;
+}
+
+.btn-preguntas {
+  background-color: #1962b1;
+  color: #ffffff;
+  width: 48%;
+}
+
+/* Estilo para cuando el botón está deshabilitado */
+button:disabled {
+  background-color: #cccccc;
+  color: #666666;
+  cursor: not-allowed;
+}
+
+.respuestas-contenedor {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-left: 4px solid #007bff;
+  border-radius: 4px;
+  display: none;
+}
+
+.linea-respuesta {
+  margin-bottom: 8px;
+  color: #333333;
+}
